@@ -1,5 +1,13 @@
 # Streamtime Companion
 
+## 3.0.0 · Live Map
+
+- A new look, simpler Layers, and a dedicated Settings page.
+- Collapsed factories hide their internal belts. Power stays separately clickable.
+- Power Plan previews turbine clearance and fuel needs before you confirm. Turbines get a little extra spacing for hand placement.
+- Linked players see shared zones on the regular map.
+- In-game neon guides are a preview. Relaunch Satisfactory from Companion to try them; guides never place buildings.
+
 ## 2.6.0 · Power Plan
 
 - Click a map marker to see its details right on the map. Storage shows contents last viewed in game.
