@@ -1,5 +1,10 @@
 # Streamtime Companion
 
+## 2.4.1 · Observer hotfix
+
+- Fixed an Observer startup error on the current Steam build of Satisfactory.
+- Companion checks game compatibility before launching the Observer.
+
 ## 2.4.0 · Observer setup
 
 - The Observer now feeds the map on fresh installs and for other players.
