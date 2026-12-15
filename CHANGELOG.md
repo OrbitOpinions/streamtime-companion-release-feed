@@ -1,5 +1,10 @@
 # Streamtime Companion
 
+## 2.6.0 · Power Plan
+
+- Click a map marker to see its details right on the map. Storage shows contents last viewed in game.
+- Open **Power Plan** to preview wind turbines, spacing, estimated peak power, and material costs. **Auto Line** previews a run of poles or towers between two points. Plans do not change your world.
+
 ## 2.5.0 · Cleaner map
 
 - Hover over a map marker to see its name. **Layers → Always show names** brings back pinned labels.
