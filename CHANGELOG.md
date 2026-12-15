@@ -1,5 +1,9 @@
 # Streamtime Companion
 
+## 3.1.0 · Sharing fix
+
+- Fixed a crash when choosing an option from the live map’s Sharing menu.
+
 ## 3.0.0 · Live Map
 
 - A new look, simpler Layers, and a dedicated Settings page.
