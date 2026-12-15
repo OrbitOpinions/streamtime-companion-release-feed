@@ -1,5 +1,11 @@
 # Streamtime Companion
 
+## 2.1.0 · Profiles, minus the guesswork
+
+**Pick up right where you left off.** Mod Profiles opens on the lineup you already selected in SMM. **Add profile file** previews a shared export; **Open SMM** takes you to the app that creates, exports, and imports profiles. No surprise mod installs.
+
+Share the original SMM export so your crew can import it as a new profile. Update from inside Companion.
+
 ## 2.0.0 · Bring your mod lineup
 
 **Your factory crew, on the same page.** Open **Utilities → Mod Profiles** to preview your Satisfactory Mod Manager lineup and export a profile file a friend can import. No account required.
