@@ -1,5 +1,13 @@
 # Streamtime Companion
 
+## 2.4.2 · Map & player tags
+
+- Restored color terrain on the factory map.
+- Fixed the missing **You** marker and added tags for nearby co-op players.
+- Reduced overlapping landmark labels and hid player markers when the feed goes offline.
+
+Map rendered by [FICSIT Atlas](https://ficsit-atlas.com/).
+
 ## 2.4.1 · Observer hotfix
 
 - Fixed an Observer startup error on the current Steam build of Satisfactory.
