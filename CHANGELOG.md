@@ -1,5 +1,11 @@
 # Streamtime Companion
 
+## 2.3.0 · Smoother updates
+
+- Open Companion again to bring back your existing window.
+- Only one Observer feeds the map at a time.
+- Updates wait 10 seconds after Companion closes before replacing files.
+
 ## 2.2.0 · Build together
 
 **Two players. One factory map.** Join the same dedicated-server world, open **Utilities → Co-op Map**, and share a room code. You’ll see the nearby machines both clients have picked up, and your Companion zone edits sync.
