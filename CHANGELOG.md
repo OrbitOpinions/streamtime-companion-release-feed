@@ -1,5 +1,11 @@
 # Streamtime Companion
 
+## 2.4.0 · Observer setup
+
+- The Observer now feeds the map on fresh installs and for other players.
+- Setup verifies Companion, Observer, the uninstaller, and the version, then checks for a live map.
+- Use **Utilities → Verify Observer** to finish the live check later.
+
 ## 2.3.0 · Smoother updates
 
 - Open Companion again to bring back your existing window.
