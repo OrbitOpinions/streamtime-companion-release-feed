@@ -1,5 +1,11 @@
 # Streamtime Companion
 
+## 2.2.0 · Build together
+
+**Two players. One factory map.** Join the same dedicated-server world, open **Utilities → Co-op Map**, and share a room code. You’ll see the nearby machines both clients have picked up, and your Companion zone edits sync.
+
+Next time, use **Reconnect** from the same world. No game saves or player trails are shared. The co-op map shows what your linked clients have seen, not the whole server.
+
 ## 2.1.0 · Profiles, minus the guesswork
 
 **Pick up right where you left off.** Mod Profiles opens on the lineup you already selected in SMM. **Add profile file** previews a shared export; **Open SMM** takes you to the app that creates, exports, and imports profiles. No surprise mod installs.
