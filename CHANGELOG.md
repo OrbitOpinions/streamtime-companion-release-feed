@@ -1,5 +1,10 @@
 # Streamtime Companion
 
+## 2.5.0 · Cleaner map
+
+- Hover over a map marker to see its name. **Layers → Always show names** brings back pinned labels.
+- Shortened the player trail so it stays out of the way.
+
 ## 2.4.3 · Update fix
 
 - Fixed an update error that blocked older clients from getting the map and player-tag fixes. Use **Check → Update** in Companion.
