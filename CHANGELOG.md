@@ -1,5 +1,9 @@
 # Streamtime Companion
 
+## 2.4.3 · Update fix
+
+- Fixed an update error that blocked older clients from getting the map and player-tag fixes. Use **Check → Update** in Companion.
+
 ## 2.4.2 · Map & player tags
 
 - Restored color terrain on the factory map.
